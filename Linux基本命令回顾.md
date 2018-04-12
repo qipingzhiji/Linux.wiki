@@ -160,4 +160,55 @@ Vim的“:!”命令还有一个特别强大的技巧可以使用。拿一个实
    以上这条命令让我在新建 java 文件时自动加入 java.skel 文件的内容.   
  autocmd BufNewFile      *.java  normal gnp   
    以上这条命令让我在新建 java 文件时自动运行 gnp 命令, 这个命令进行一些特殊化   
-   处理, 比如将新 java 文件中的 __date__ 替换成今天的日期什么的.   
+   处理, 比如将新 java 文件中的 __date__ 替换成今天的日期什么的.     
+- PARTII配置文件
+  在启动的进修vim会读取/etc/vimrc和~/.vimrc；    
+  1.去掉vi一致性模式，避免以前版本的一些bug和局限 set nocompatible     
+  2.显示行号 set number    
+  3.检测文件的类型 filetype on   
+  4.记录历史的行数 set history=1000    
+  5.背景颜色使用黑色 set background=dark   
+  6.语法高亮度显示 syntax on    
+  7.下面两行在进行编写代码的时候，在格式上起很有用：      
+     第一行，vim使用自动对齐，也就是把当前行的对齐格式应用到下一行；      
+     第二行，依据上面的对齐格式，智能的选择对齐方式，对于类似c语言编写上很有用   
+     set autoindent    
+     set smartindent     
+  9.c语言对齐方式，最好用它    
+     set cindent     
+  10.第一行设置tab键为4个空格，第二行设置当行之间交错时使用4个空格    
+     set tabstop=4    
+     set shiftwidth=4    
+  11.以空格代替tab，注意mark文件有时候必须用tab，而不能用空格来代替   
+     set  expandtab    
+  12.设置匹配模式，类似当输入一个左括号时会匹配相应的那个右括号    
+     set showmatch   
+  13.在编辑过程中，在右下角显示光标位置的状态行   
+     set ruler   
+  14.默认情况下，寻找匹配是高亮度显示的，该设置关闭高亮显示，最好定义快捷键     
+    set nohls       
+    打开高亮     
+    set hlsearch      
+  15.查询时非常方便，如要查找book单词；   
+  17.设置退格键    
+    set backspace=2    
+    set backspace=indent,eol,start    
+  18.不进行文件备份       
+    set nobackup      
+  19.不要交换文件    
+    set noswapfile    
+  20.去除vim的GUI版本中的toolbar     
+    set guioptions_=T    
+  21.当vim进行编辑时，如果命令错误，会发出一个响声，该设置去去掉响声     
+    set vbt_vb=      
+  22.设定文件编码类型，彻底解决中文编码问题    
+    let &termencoding=&encoding    
+    set fileencodings=utf_8,gbk,ucs-bom,cp936    
+    set fenc=utf-8 '' default fileencoding   
+    set fencs=utf-8,gb18030,gbk,gb2312,cp936,ucs-bom,euc-jp    
+   23. 显示非可见的字符    
+    set list   
+
+    
+  
+  
