@@ -27,6 +27,9 @@
   1. kill -9 进程的pid  
   2. killall -9 进程的名称
 # Linux下文件操作  
+## 撤销与恢复   
+  1. u  撤销   
+  2. `ctrl+r` 恢复上一步的操作   
 ## 文件的复制  
 + 文件复制命令cp  
    命令格式：cp [-adfilprsu] 源文件(source) 目标文件(destination)  
